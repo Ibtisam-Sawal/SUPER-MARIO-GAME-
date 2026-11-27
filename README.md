@@ -27,7 +27,6 @@ The program uses VGA Mode 13h. The `.COM` code, data, and stack share one segmen
 | Key | Action |
 | --- | --- |
 | Left and Right arrows | Move |
-| Left Shift | Run |
 | Space | Jump; hold for a higher jump |
 | Up and Down arrows | Select title option |
 | Enter | Start, select, or continue after an end screen |
